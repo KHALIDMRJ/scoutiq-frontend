@@ -1,0 +1,91 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* ── Dark theme (default) ─────────────────────────────────────────────────── */
+:root,
+html.dark {
+  --pitch: #0a3d1f;
+  --pitch-light: #0f5c2e;
+  --gold: #f0b429;
+  --gold-dim: #8a6500;
+  --surface: #070d0a;
+  --surface-2: #0d1a11;
+  --surface-3: #132019;
+  --border: #1a3024;
+  --text: #e8f5ec;
+  --text-sub: #7a9e87;
+  --danger: #ef4444;
+  --success: #22c55e;
+  color-scheme: dark;
+}
+
+/* ── Light theme ──────────────────────────────────────────────────────────── */
+html.light {
+  --pitch: #0a3d1f;
+  --pitch-light: #0f5c2e;
+  --gold: #c9920a;
+  --gold-dim: #7a5800;
+  --surface: #f6faf7;
+  --surface-2: #ecf4ef;
+  --surface-3: #dfeee4;
+  --border: #b8d4c0;
+  --text: #0a1a0f;
+  --text-sub: #3d6b50;
+  --danger: #dc2626;
+  --success: #16a34a;
+  color-scheme: light;
+}
+
+@layer base {
+  body {
+    background: var(--surface);
+    color: var(--text);
+    font-family: var(--font-body), system-ui, -apple-system, sans-serif;
+  }
+  h1, h2, h3, h4, h5, h6 {
+    font-family: var(--font-display), system-ui, sans-serif;
+    letter-spacing: -0.01em;
+  }
+  ::selection {
+    background: var(--gold);
+    color: var(--surface);
+  }
+  /* Smooth color transitions when theme switches */
+  *, *::before, *::after {
+    transition: background-color 0.2s ease, border-color 0.2s ease;
+  }
+  /* Opt-out for elements where transition is distracting */
+  svg, img, video, canvas {
+    transition: none;
+  }
+}
+
+@layer utilities {
+  .text-balance {
+    text-wrap: balance;
+  }
+  .bg-grain {
+    background-image: radial-gradient(
+      rgba(255, 255, 255, 0.015) 1px,
+      transparent 1px
+    );
+    background-size: 3px 3px;
+  }
+  /* Safe area utility for mobile bottom nav */
+  .pb-safe {
+    padding-bottom: env(safe-area-inset-bottom, 0px);
+  }
+  .pb-nav-safe {
+    padding-bottom: calc(5rem + env(safe-area-inset-bottom, 0px));
+  }
+}
+
+/* Reduced-motion: disable non-essential animations */
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}

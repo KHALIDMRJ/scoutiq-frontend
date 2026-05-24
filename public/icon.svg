@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" fill="none">
+  <rect width="512" height="512" rx="96" fill="#070d0a"/>
+  <circle cx="256" cy="256" r="160" stroke="#f0b429" stroke-width="12" fill="none"/>
+  <!-- Football pentagon pattern -->
+  <polygon points="256,148 296,180 280,228 232,228 216,180" fill="#f0b429" opacity="0.9"/>
+  <line x1="296" y1="180" x2="352" y2="196" stroke="#f0b429" stroke-width="10" stroke-linecap="round"/>
+  <line x1="216" y1="180" x2="160" y2="196" stroke="#f0b429" stroke-width="10" stroke-linecap="round"/>
+  <line x1="232" y1="228" x2="210" y2="295" stroke="#f0b429" stroke-width="10" stroke-linecap="round"/>
+  <line x1="280" y1="228" x2="302" y2="295" stroke="#f0b429" stroke-width="10" stroke-linecap="round"/>
+  <line x1="256" y1="148" x2="256" y2="96" stroke="#f0b429" stroke-width="10" stroke-linecap="round"/>
+</svg>

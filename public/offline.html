@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ScoutIQ — Offline</title>
+  <style>
+    :root { --gold: #f0b429; --surface: #070d0a; --text: #e8f5ec; --text-sub: #7a9e87; }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      background: var(--surface);
+      color: var(--text);
+      font-family: system-ui, -apple-system, sans-serif;
+      min-height: 100dvh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      padding: 24px;
+    }
+    .container { max-width: 380px; }
+    .icon {
+      width: 72px; height: 72px;
+      margin: 0 auto 24px;
+      border-radius: 50%;
+      border: 2px solid rgba(240,180,41,0.3);
+      display: flex; align-items: center; justify-content: center;
+    }
+    h1 { font-size: 1.5rem; font-weight: 700; letter-spacing: -0.01em; margin-bottom: 12px; }
+    p { color: var(--text-sub); font-size: 0.9rem; line-height: 1.6; }
+    button {
+      margin-top: 28px;
+      background: var(--gold);
+      color: #070d0a;
+      border: none; border-radius: 9999px;
+      padding: 12px 28px;
+      font-weight: 600; font-size: 0.875rem;
+      cursor: pointer;
+    }
+    button:hover { opacity: 0.9; }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <div class="icon">
+      <svg viewBox="0 0 24 24" width="32" height="32" fill="none" stroke="#f0b429" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+        <line x1="1" y1="1" x2="23" y2="23"/>
+        <path d="M16.72 11.06A10.94 10.94 0 0118 12.5"/>
+        <path d="M5 12.55a11 11 0 015.52-2.99"/>
+        <path d="M10.71 5.05A16 16 0 0122.56 9"/>
+        <path d="M1.42 9a15.91 15.91 0 014.7-2.88"/>
+        <path d="M8.5 16.08a6 6 0 017 0"/>
+        <circle cx="12" cy="20" r="1"/>
+      </svg>
+    </div>
+    <h1>You're offline</h1>
+    <p>Connect to the internet to access your analytics, match data, and AI reports.</p>
+    <button onclick="window.location.reload()">Try again</button>
+  </div>
+</body>
+</html>
